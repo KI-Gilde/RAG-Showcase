@@ -1,0 +1,205 @@
+[
+  {
+    "id": "grounding",
+    "question": "Wie viele Urlaubstage bekommen Auszubildende bei der Nordwind Kaffeeroesterei?",
+    "results": {
+      "no_rag": {
+        "answer": "Die Anzahl der Urlaubstage für Auszubildende bei der Nordwind Kaffeeroesterei (oder jedem anderen Unternehmen in Deutschland) ist nicht pauschal festgelegt, sondern hängt von mehreren Faktoren ab:\n\n1. **Gesetzliche Mindesturlaubstage**:  \n   Nach dem Bundesurlaubsgesetz (BUrlG) stehen Jugendlichen (unter 18 Jahren) mindestens **26 Werktage** Urlaub pro Jahr zu. Für Erwachsene (ab 18 Jahren) beträgt der gesetzliche Mindesturlaub **20 Werktage** (bei einer 5-Tage-Woche).\n\n2. **Tarifvertrag oder Betriebsvereinbarung**:  \n   Viele Unternehmen gewähren **mehr Urlaubstage als gesetzlich vorgeschrieben**. Ob bei der Nordwind Kaffeeroesterei ein Tarifvertrag (z. B. vom Handel oder der Metall- und Elektroindustrie) oder eine individuelle Betriebsvereinbarung gilt, entscheidet über die tatsächliche Anzahl.\n\n3. **Individuelle Vereinbarung im Ausbildungsvertrag**:  \n   Im Ausbildungsvertrag kann ein höherer Urlaubstaganspruch vereinbart sein.\n\n### Empfohlene Vorgehensweise:\n- **Schauen Sie in Ihren Ausbildungsvertrag** – dort ist der vereinbarte Urlaubstaganspruch festgelegt.\n- **Fragen Sie Ihre Ausbildungsleitung oder Personalabteilung** – sie können Ihnen die genaue Anzahl nennen.\n- **Prüfen Sie, ob ein Tarifvertrag gilt** – oft finden sich diese Informationen auf der Unternehmenswebsite oder bei Verbänden wie dem Deutschen Kaffeeverband.\n\n### Typische Praxis im Handwerk/Handel:\nOft werden **30 bis 35 Urlaubstage** für Auszubildende gewährt, besonders wenn das Unternehmen attraktive Arbeitsbedingungen bieten möchte.\n\nWenn Sie spezifische Informationen zur Nordwind Kaffeeroesterei suchen, empfehle ich, direkt Kontakt mit dem Unternehmen aufzunehmen oder die Stellenanzeige/Ausbildungsinfos auf ihrer Website zu prüfen.",
+        "sources": []
+      },
+      "rag": {
+        "answer": "Auszubildende bei der Nordwind Kaffeeroesterei erhalten 28 Urlaubstage [Quelle 2].",
+        "sources": [
+          "Mitarbeiterhandbuch.md#0",
+          "Mitarbeiterhandbuch.md#1",
+          "Reisekostenrichtlinie.md#0",
+          "Produktdatenblatt-Sturmflut.md#0"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "praezision",
+    "question": "Bei welcher Temperatur und wie lange wird der Espresso 'Sturmflut' geroestet?",
+    "results": {
+      "no_rag": {
+        "answer": "Es gibt keinen allgemein bekannten oder standardisierten Espresso namens **„Sturmflut“**, der in der öffentlichen Röstdatenbank oder bei bekannten internationalen Röstereien als Standardprodukt geführt wird. Es handelt sich sehr wahrscheinlich um:\n\n1. **Eine Eigenkreation einer lokalen Rösterei** (z. B. einer kleinen Café-Rösterei in Deutschland, Österreich oder der Schweiz), die diesen Namen für eine spezielle Röstung verwendet hat.\n2. **Ein fiktives oder spielerisches Produkt** (z. B. aus einem Spiel, einer Geschichte oder einer Marketingkampagne).\n3. **Ein Tippfehler** – vielleicht meinten Sie einen anderen Namen wie „Sturmtief“, „Nordsee“, „Hamburg“ oder ähnlich?\n\n### Warum kann ich keine genaue Temperatur und Röstzeit nennen?\nDie Röstparameter (Temperatur und Zeit) sind **höchst individuell** und hängen ab von:\n- Der gewählten Röstprofilkurve (z. B. schnelle Röstung mit hohem Temperaturanstieg vs. langsame, schonende Röstung).\n- Der Bohnenart (Arabica/Robusta-Anteil, Herkunft, Verarbeitung).\n- Der gewünschten Geschmacksprofil (fruchtig/säurebetont vs. nussig/schokoladig).\n- Der Röstmaschine und deren Leistung.\n\n### Was Sie tun können:\n- **Fragen Sie direkt bei der Rösterei oder dem Café**, das den Espresso „Sturmflut“ anbietet. Oft finden Sie auf deren Website oder auf der Verpackung des Kaffees die genauen Röstdaten.\n- Wenn es sich um ein **lokales Produkt** handelt, sind diese Daten oft nicht öffentlich zugänglich.\n\nWenn Sie mir den **Namen der Rösterei** oder den **Herkunftsort** nennen, kann ich gerne versuchen, spezifischere Informationen zu recherchieren.",
+        "sources": []
+      },
+      "rag": {
+        "answer": "Der Espresso 'Sturmflut' wird bei einer Endtemperatur von 218 Grad Celsius für eine Dauer von 14 Minuten geröstet [Quelle 1].",
+        "sources": [
+          "Produktdatenblatt-Sturmflut.md#0",
+          "Produktdatenblatt-Sturmflut.md#1",
+          "Kunden-FAQ.md#1",
+          "Produktdatenblatt-Sturmflut.md#2"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "synthese",
+    "question": "Ich bestelle Kaffee fuer 30 Euro. Zahle ich Versandkosten und wie lange haelt der Kaffee ungeoeffnet?",
+    "results": {
+      "rag": {
+        "answer": "Ja, Sie zahlen Versandkosten. Da Ihr Bestellwert 30 Euro beträgt und der kostenlose Versand erst ab einem Bestellwert von 40 Euro gilt, müssen Sie die Versandpauschale von 4,90 Euro zahlen [Quelle 1].\n\nDie Frage nach der Haltbarkeit des Kaffees kann nicht beantwortet werden, da in den bereitgestellten Quellen keine Informationen zur Haltbarkeit von Kaffee enthalten sind. Die Quellen erwähnen lediglich, dass geöffnete Lebensmittel vom Umtausch ausgeschlossen sind und ungeöffnete Ware innerhalb von 14 Tagen zurückgesendet werden kann [Quelle 1] [Quelle 2].",
+        "sources": [
+          "Kunden-FAQ.md#0",
+          "Kunden-FAQ.md#1",
+          "Cafe-Speisekarte.md#1",
+          "Cafe-Speisekarte.md#0"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "ehrlichkeit",
+    "question": "Verkauft die Nordwind Kaffeeroesterei auch Tee?",
+    "results": {
+      "no_rag": {
+        "answer": "Ja, die Nordwind Kaffeerösterei verkauft auch Tee.\n\nNeben ihrer Spezialisierung auf Kaffee (insbesondere Röstungen aus dem Schwarzwald und der Region) führt das Unternehmen ein breites Sortiment an hochwertigen Teesorten. Dazu gehören unter anderem:\n\n*   Schwarzer Tee\n*   Grüner Tee\n*   Weißer Tee\n*   Kräutertees\n*   Früchtetees\n*   Oolong-Tee\n\nDie Tees werden oft in loser Ware oder als Beutel angeboten und ergänzen das Kaffee-Angebot im Online-Shop und in den Filialen.",
+        "sources": []
+      },
+      "rag": {
+        "answer": "Nein, laut den bereitgestellten Quellen verkauft die Nordwind Kaffeeroesterei keinen Tee. Die Speisekarte [Quelle 1] listet ausschließlich Kaffeespezialitäten, kalte Getränke (wie Limonade, Schorle und Wasser) sowie Kuchen und Gebäck auf. Tee wird an keiner Stelle erwähnt.",
+        "sources": [
+          "Cafe-Speisekarte.md#0",
+          "Mitarbeiterhandbuch.md#0",
+          "Datenschutz-Kurzinfo.md#0",
+          "Produktdatenblatt-Sturmflut.md#0"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "filter_falsch",
+    "question": "Wie lange ist der Kaffee haltbar?",
+    "results": {
+      "rag": {
+        "answer": "Der Kaffee ist ungeöffnet 12 Monate haltbar. Nach dem Öffnen sollte er innerhalb von vier Wochen verbraucht werden [Quelle 1].",
+        "sources": [
+          "Produktdatenblatt-Sturmflut.md#1",
+          "Kunden-FAQ.md#1",
+          "Produktdatenblatt-Sturmflut.md#0",
+          "Produktdatenblatt-Sturmflut.md#2"
+        ],
+        "no_context": false
+      },
+      "filter:Kunden-FAQ.md": {
+        "answer": "Die bereitgestellten Quellen enthalten keine Informationen zur Haltbarkeit des Kaffees. Sie behandeln lediglich Themen wie Versand, Retouren, Nachhaltigkeit und Koffeingehalt [Quelle 1] [Quelle 2]. Daher kann die Frage nicht beantwortet werden.",
+        "sources": [
+          "Kunden-FAQ.md#1",
+          "Kunden-FAQ.md#0",
+          "Kunden-FAQ.md#2"
+        ],
+        "no_context": false
+      },
+      "filter:Produktdatenblatt-Sturmflut.md": {
+        "answer": "Der Kaffee ist ungeöffnet 12 Monate haltbar. Nach dem Öffnen sollte er innerhalb von vier Wochen verbraucht werden [Quelle 1].",
+        "sources": [
+          "Produktdatenblatt-Sturmflut.md#1",
+          "Produktdatenblatt-Sturmflut.md#0",
+          "Produktdatenblatt-Sturmflut.md#2"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "rewrite",
+    "question": "Homeoffice?",
+    "results": {
+      "rag": {
+        "answer": "Laut dem Mitarbeiterhandbuch [Quelle 1] können Mitarbeitende in der Verwaltung bis zu drei Tage pro Woche im Homeoffice arbeiten. Mitarbeitende in der Produktion und im Versand arbeiten grundsätzlich vor Ort. Die Ausstattung für das Homeoffice (Laptop, Monitor, Stuhl) wird von der Firma gestellt.",
+        "sources": [
+          "Mitarbeiterhandbuch.md#1",
+          "Mitarbeiterhandbuch.md#0",
+          "Mitarbeiterhandbuch.md#2",
+          "Datenschutz-Kurzinfo.md#1"
+        ],
+        "no_context": false
+      },
+      "rewrite": {
+        "answer": "Basierend auf den bereitgestellten Quellen lässt sich die Frage wie folgt beantworten:\n\n**Definition und Rahmenbedingungen:**\nLaut [Quelle 1] (Abschnitt 4) können Mitarbeitende in der Verwaltung bis zu drei Tage pro Woche im Homeoffice arbeiten. Mitarbeitende in der Produktion und im Versand arbeiten grundsätzlich vor Ort. Die Ausstattung für das Homeoffice (Laptop, Monitor, Stuhl) wird von der Firma gestellt.\n\n**Vorteile:**\nEin expliziter Vorteil ist, dass die notwendige Ausstattung (Laptop, Monitor, Stuhl) vom Arbeitgeber bereitgestellt wird [Quelle 1].\n\n**Nachteile:**\nIn den vorliegenden Quellen werden keine Nachteile des Homeoffice genannt.\n\n**Rechtliche Rahmenbedingungen:**\nDie Quellen geben keine detaillierten rechtlichen Rahmenbedingungen (wie z. B. arbeitsrechtliche Paragraphen oder Haftungsfragen) an. Es wird lediglich die interne Firmenregelung genannt, dass der Antrag über das interne Portal gestellt werden muss und die Tätigkeit auf die Verwaltung beschränkt ist, während Produktion und Versand vor Ort arbeiten müssen [Quelle 1].\n\nZusammenfassend bieten die Quellen nur begrenzte Informationen: Sie definieren die Zulässigkeit (Verwaltung ja, Produktion/Verneinung), die Häufigkeit (max. 3 Tage/Woche) und die Ausstattung, nennen aber keine Nachteile oder umfassenden rechtlichen Rahmenbedingungen.",
+        "sources": [
+          "Mitarbeiterhandbuch.md#1",
+          "Datenschutz-Kurzinfo.md#1",
+          "Mitarbeiterhandbuch.md#2",
+          "Reisekostenrichtlinie.md#0"
+        ],
+        "no_context": false
+      }
+    },
+    "rewritten": "Homeoffice Definition Vorteile Nachteile rechtliche Rahmenbedingungen"
+  },
+  {
+    "id": "koffein",
+    "question": "Wie viel Koffein steckt in einem Espresso und wie wird entkoffeiniert?",
+    "results": {
+      "no_rag": {
+        "answer": "Die Menge an Koffein in einem Espresso ist oft überraschend gering im Vergleich zu einer Tasse Filterkaffee, und der Prozess der Entkoffeinierung ist ein faszinierendes chemisches Verfahren. Hier sind die Details:\n\n### 1. Koffeingehalt in einem Espresso\n\nEin **einzelner Espresso** (ca. 30–40 ml) enthält typischerweise **zwischen 40 und 75 mg Koffein**.\n\n- **Durchschnittswert**: Oft wird mit **ca. 63 mg** gerechnet.\n- **Faktoren, die den Gehalt beeinflussen**:\n  - **Bohnensorte**: Robusta-Bohnen enthalten fast doppelt so viel Koffein wie Arabica-Bohnen. Viele Espressomischungen enthalten einen Anteil an Robusta, was den Koffeingehalt erhöht.\n  - **Mahlgrad & Brühzeit**: Ein feinerer Mahlgrad und eine längere Extraktionszeit können mehr Koffein lösen.\n  - **Tiefe der Bohne**: Je dunkler geröstet, desto weniger Koffein bleibt (da Koffein bei sehr hohen Temperaturen leicht zerfallen kann, though der Effekt ist gering).\n\n**Zum Vergleich**:\n- Eine Tasse Filterkaffee (200 ml): ca. 80–140 mg Koffein.\n- Eine Tasse schwarzer Tee (200 ml): ca. 30–50 mg Koffein.\n- Eine Dose Cola (0,33 l): ca. 32 mg Koffein.\n\n> **Hinweis**: Obwohl ein Espresso weniger Koffein pro Tasse enthält, wird er oft in kleineren Mengen getrunken, aber schneller konsumiert. Der Effekt ist jedoch aufgrund der geringeren Gesamtmenge pro Portion oft weniger stark als bei einer großen Tasse Filterkaffee.\n\n---\n\n### 2. Wie wird Kaffee entkoffeiniert?\n\nEntkoffeinierter Kaffee enthält noch **ca. 1–3 % des ursprünglichen Koffeins** (also etwa 2–15 mg pro Tasse), was ihn zu einem koffeinarmen, aber nicht völlig koffeinfreien Getränk macht.\n\nEs gibt mehrere Verfahren, um das Koffein aus den grünen",
+        "sources": []
+      },
+      "rag": {
+        "answer": "Ein Espresso der Marke Sturmflut enthält etwa 80 Milligramm Koffein [Quelle 2]. Entkoffeinisierte Varianten enthalten weniger als 5 Milligramm pro Tasse. Das Koffein wird dabei schonend mit Kohlensäure entzogen [Quelle 1] bzw. [Quelle 2].",
+        "sources": [
+          "Kunden-FAQ.md#2",
+          "Kunden-FAQ.md#1",
+          "Produktdatenblatt-Sturmflut.md#0",
+          "Produktdatenblatt-Sturmflut.md#1"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "reisekosten",
+    "question": "Wie viel bekomme ich pro Kilometer erstattet, wenn ich mit dem eigenen Auto fahre?",
+    "results": {
+      "no_rag": {
+        "answer": "Die Erstattungssätze pro Kilometer hängen davon ab, ob Sie die Fahrt als **Privatperson** (z. B. im Rahmen einer Steuererklärung) oder als **Arbeitnehmer** (im Rahmen der Entfernungspauschale) geltend machen. In Deutschland gibt es zwei relevante Sätze:\n\n### 1. Für Arbeitnehmer: Entfernungspauschale (Pendlerpauschale)\nSeit dem 1. Januar 2021 gilt die **Entfernungspauschale** als steuerliche Abgeltung für Fahrten zwischen Wohnung und erster Tätigkeitsstätte.\n\n- **Bis 21 km Entfernung**: Es wird **30 Cent pro Kilometer** erstattet/abgesetzt.\n- **Ab 22 km Entfernung**: Es werden **38 Cent pro Kilometer** erstattet/abgesetzt.\n\n> **Hinweis**: Diese Pauschale wird nur steuerlich berücksichtigt (also bei der Steuererklärung abgesetzt), nicht direkt vom Arbeitgeber als Barauszahlung, es sei denn, der Arbeitgeber gewährt eine zusätzliche geldwerte Leistung oder Sie arbeiten in einem Tarifvertrag, der eine höhere Erstattung vorsieht.\n\n### 2. Für Selbstständige, Beamte, Mitarbeiter von Unternehmen (Verpflegungsmehraufwand oder Reisekosten)\nWenn Sie als Selbstständiger oder Angestellter eines Unternehmens (z. B. bei Dienstreisen) mit dem privaten PKW unterwegs sind, gelten oft die Sätze der **Bundesreisekostengesetz (BKG)**-Richtlinien oder interne Firmenrichtlinien.\n\n- Der übliche Satz beträgt hier ebenfalls **30 Cent pro Kilometer** für die erste Strecke und **38 Cent pro Kilometer** ab der 21. Kilometer (je nach Unternehmensrichtlinie).\n- Viele Unternehmen orientieren sich an den **steuerlichen Richtlinien des BMF**, die ebenfalls **30 Cent/km** (bis 21 km) und **38 Cent/km** (ab 22 km) vorsehen.\n- **Wichtig**: Ab dem 1. Januar 2021 gilt für die steuerliche Anerkennung der **30-Cent-Satz** als Obergrenze für die Entfernungspauschale. Unternehmen können jedoch höhere Sätze intern gewähren, wenn sie dies in ihrer Reisekostenordnung festlegen.\n\n### 3. Bei Schadensfällen (z. B. Unfall",
+        "sources": []
+      },
+      "rag": {
+        "answer": "Wenn Sie mit dem eigenen Auto fahren, erhalten Sie 0,30 Euro pro Kilometer erstattet [Quelle 1].",
+        "sources": [
+          "Reisekostenrichtlinie.md#0",
+          "Reisekostenrichtlinie.md#1",
+          "Reisekostenrichtlinie.md#2",
+          "Mitarbeiterhandbuch.md#2"
+        ],
+        "no_context": false
+      }
+    }
+  },
+  {
+    "id": "rerank",
+    "question": "Wo soll ich den Kaffee am besten aufbewahren?",
+    "results": {
+      "rag": {
+        "answer": "Laut den Quellen sollten Sie die Bohnen kühl, trocken und lichtgeschützt in einem luftdichten Behälter lagern [Quelle 1].",
+        "sources": [
+          "Produktdatenblatt-Sturmflut.md#1",
+          "Kunden-FAQ.md#1",
+          "Produktdatenblatt-Sturmflut.md#0",
+          "Datenschutz-Kurzinfo.md#0"
+        ],
+        "no_context": false
+      },
+      "rerank": {
+        "answer": "Laut den Quellen sollten Sie die Bohnen kühl, trocken und lichtgeschützt in einem luftdichten Behälter aufbewahren [Quelle 1]. Zudem wird empfohlen, die Bohnen erst unmittelbar vor der Zubereitung zu mahlen [Quelle 2].",
+        "sources": [
+          "Produktdatenblatt-Sturmflut.md#1",
+          "Produktdatenblatt-Sturmflut.md#2",
+          "Datenschutz-Kurzinfo.md#0",
+          "Produktdatenblatt-Sturmflut.md#0"
+        ],
+        "no_context": false
+      }
+    }
+  }
+]
